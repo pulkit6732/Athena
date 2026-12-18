@@ -1,0 +1,16 @@
+{
+ "sets": {
+  "dtest": {
+   "cases": 348,
+   "agree": 348,
+   "failed": 0
+  },
+  "replication": {
+   "cases": 90,
+   "agree": 90,
+   "failed": 0
+  }
+ },
+ "mismatches": [],
+ "missing": []
+}

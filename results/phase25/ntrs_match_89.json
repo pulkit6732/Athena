@@ -1,0 +1,2485 @@
+{
+ "rule": "Phase 25: match completed TechPort projects (NASA-assigned trlCurrent) to NTRS reports by title. No download, no Athena.\n\nRun: python ntrs_match.py <levels e.g. 7,8,9> <out.json>\nMatch rule (fixed before any engine run):\n- query NTRS with the project title (Phase/SBIR words removed);\n- among the top 10 hits keep those with public PDF download, distribution PUBLIC, publication year in\n  [startYear-1, endYear+3];\n- score = token Jaccard(project title, report title) on content words; accept the best hit only if score >= 0.5.\nLabel = the project's trlCurrent from TechPort (NASA), never a judgement about the report.\n",
+ "min_score": 0.5,
+ "failed": [],
+ "rows": [
+  {
+   "project_id": 101849,
+   "title": "Cryomechanical Preconcentration System for Trace Gas Analysis",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2018,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 101889,
+   "title": "Intelligent Electronic Speed Controller",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2018,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102022,
+   "title": "Cognitive Constellation Management Scheduling",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102106,
+   "title": "In-Space Demonstration of Submicron Active Optomechanical Control",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102220,
+   "title": "Power Balance Solver Enhanced by an Experimental Absorption Cross-Section Database",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102246,
+   "title": "Fast, Parallel, High-Quality Voronoi Mesh Generator",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102427,
+   "title": "Physics-Based Conceptual Design Tools",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20240016249,
+    "ntrs_title": "Design Under Uncertainty for Conceptual Aircraft Design Leveraging Analytical Gradients",
+    "year": 2024,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20240016249/downloads/SciTech_25.pdf",
+    "score": 0.2,
+    "sti_type": "PRESENTATION",
+    "copyright": "MAY_INCLUDE_COPYRIGHT_MATERIAL"
+   }
+  },
+  {
+   "project_id": 102428,
+   "title": "Cell Reprogramming Facility",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102430,
+   "title": "6 CFM Electrochemical Hydrogen Pump and Compressor",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102432,
+   "title": "Enhanced Detection, Tracking, and Integration for the ATCOM Video Processing Platform",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102465,
+   "title": "A Distributed Master-less DC/DC Converter System for the Optimum Utilization of Interconnected Lithium-Based Battery Modules",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102471,
+   "title": "Advanced Fluids Processing using Superhydrophobic Surfaces",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102497,
+   "title": "A Low Noise, Low Power, Cryogenic Differential Amplifier for Reducingthe Timing Jitter in Superconducting Nanowire Single Photon Detectors",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102534,
+   "title": "Attitude Determination and Control System (ADCS) for Cubesats",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102587,
+   "title": "Colloids Commercial Microgravity Research Facility",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102733,
+   "title": "High-Performance Infrared Laser Sensor Technology Readiness & Maturation Project",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102779,
+   "title": "Innovative Deployable Solar Array for SmallSat and CubeSat Applications",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102786,
+   "title": "In-Space Demonstration of Submicron Active Optomechanical Control",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2020,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102915,
+   "title": "Multi-Purpose Variable-gravity Platform (MVP) Development",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102923,
+   "title": "NASA /Army Forward Operating Base Gray Water Recycling System",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 102945,
+   "title": "Non-Toxic Monopropellant Propulsion",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20205011058,
+    "ntrs_title": "Development of a CubeSat-Scale Green Monopropellant Propulsion System for NASA\u2019s Lunar Flashlight Mission",
+    "year": 2020,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20205011058/downloads/Huggins_Grayson_Lunar_Flashlight_SciTech2021_Manuscript_12092020.pdf",
+    "score": 0.2,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 102968,
+   "title": "Performance Based Autonomous Precision Approach and Landing System",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 103022,
+   "title": "rHEALTH X for Comprehensive Biomedical Analysis",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2018,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 103028,
+   "title": "Robust Radiation Hard Low Power DAC",
+   "trl_begin": 1,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 103069,
+   "title": "Soil Moisture Mapping sUAS",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10346,
+   "title": "Innovative Solid State Lighting Replacements for Industrial and Test Facility Locations",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10376,
+   "title": "Mesh Generation and Adaption for High Reynolds Number RANS Computations",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2011,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10463,
+   "title": "Mesh Generation and Adaption for High Reynolds Number RANS Computations",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10494,
+   "title": "Propellant Handler\u2019s Ensemble, aka Self-Contained Atmospheric Protective Ensemble (SCAPE), Ventilator Improvement Study",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2012,
+   "end_year": 2012,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106636,
+   "title": "SPYDER",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20190030467,
+    "ntrs_title": "Design of a Nozzle for the Spyder 2nd Stage Solid Rocket Motor",
+    "year": 2019,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20190030467/downloads/20190030467.pdf",
+    "score": 0.125,
+    "sti_type": "OTHER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 106715,
+   "title": "ARMAS Dual Monitor Pre-Operations Mission Demonstration (ARMAS DM POMD)",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106734,
+   "title": "Enhancing Commercial Suborbital Vehicle Utilization and Collecting New Suborbital Scientific Data",
+   "trl_begin": 8,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106799,
+   "title": "Payload Accelerator for CubeSat Endeavors",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20220005382,
+    "ntrs_title": "NASA SmallSat LEARN Forum Briefing: PACE (Payload Accelerator for CubeSat Endeavors)",
+    "year": 2022,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20220005382/downloads/2022-03-23v2%20Mission%20Briefing%20Template%20-%20PACE%20Final%20-%20Release.pdf",
+    "score": 0.444,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 106811,
+   "title": "X-NAV Autonomous Navigation Demonstration",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106818,
+   "title": "X-NAV Autonomy Suite",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106819,
+   "title": "Lunar Flashlight",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2018,
+   "end_year": 2023,
+   "match": {
+    "ntrs_id": 20170010219,
+    "ntrs_title": "Lunar Flashlight and Other Lunar Cubesats",
+    "year": 2017,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20170010219/downloads/20170010219.pdf",
+    "score": 0.5,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 106820,
+   "title": "Cis Lunar Autonomous Positioning System Technology Operations and Navigation Experiment",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2026,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20260010487,
+    "ntrs_title": "CAPSTONE as a Software-Defined Satellite: Demonstrating Multi-Level on-Orbit Software Updates at Lunar Distance",
+    "year": 2026,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20260010487/downloads/IEEE_RISC_2026_paper_37.pdf",
+    "score": 0.059,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 106824,
+   "title": "Payload Accelerator for Cubesat Endeavors V-R3x",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106827,
+   "title": "Tiled Ionic Liquid Electrospray Propulsion Demonstration",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106831,
+   "title": "Qualification Testing of Nanosatellite Propulsion System",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 106833,
+   "title": "Lifetime Trend Testing of the Phase Four RF Thruster for Small Spacecraft Missions",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10720,
+   "title": "Controlled Thermal Expansion Alloys",
+   "trl_begin": 1,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 10957,
+   "title": "IPEX: Intelligent Payload Flight Experiment",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 112889,
+   "title": "High-Volume Production of Lightweight, Multi-Junction Solar Cells Using 6-inch GaAs",
+   "trl_begin": 8,
+   "trl_current": 9,
+   "start_year": 2019,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 112897,
+   "title": "Advanced Multi-Pass Cell Technology",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 112900,
+   "title": "Advancing Hyperspectral Data Cube Query Capabilities through Apache Spark DataFrame Abstraction",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 112930,
+   "title": "Decision Support Platform for Cropland Management and Forecasting",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20170001276,
+    "ntrs_title": "A Satellite Data-Driven, Client-Server Decision Support Application for Agricultural Water Resources Management",
+    "year": 2016,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20170001276/downloads/20170001276.pdf",
+    "score": 0.2,
+    "sti_type": "ABSTRACT",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 112966,
+   "title": "Interactive Rapid Generation of Simulated Science Data",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113028,
+   "title": "3U SpaceVPX Image Processing Computing Experiment on MISSE-FF",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113048,
+   "title": "Adaptive Venturi for Surge Pressure Mitigation",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113070,
+   "title": "Advancement and Commercialization of Methane-Based Products for the Circular Economy",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113103,
+   "title": "Augmented Intelligence & Cognitive Support Ecosystem (AICSE)",
+   "trl_begin": 1,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113119,
+   "title": "Bi2212 Superconductors for High-Power Density Motors for Aero Propulsion",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113122,
+   "title": "Biopharmaceutical Uniform Crystallization Test Bed",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113147,
+   "title": "Comprehensive Acoustic Analysis for Urban Air Mobility Vehicles",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20230013235,
+    "ntrs_title": "Community Noise Impact of Urban Air Mobility Vehicle Operations",
+    "year": 2023,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20230013235/downloads/23-10%20CEAS_DLR%20Keynote_v2.pdf",
+    "score": 0.25,
+    "sti_type": "PRESENTATION",
+    "copyright": "MAY_INCLUDE_COPYRIGHT_MATERIAL"
+   }
+  },
+  {
+   "project_id": 113187,
+   "title": "Efficient and Secure Communications for Spacecraft Beyond LEO",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113235,
+   "title": "Global Skin Friction Sensor for Cryogenic Wind Tunnels",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113282,
+   "title": "Independent Authentication of ADS-B And Transponder Equipped Aircraft Location",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113304,
+   "title": "Intelligent Network Slicing and Policy-based Routing Engine (INSPiRE)",
+   "trl_begin": 3,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113327,
+   "title": "Low Coherence Wavefront Probe for Nanometer Level Free-Form Metrology",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113336,
+   "title": "Low SWaP-C RemoteID Device for UAS",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113401,
+   "title": "Next Generation Distributed Electric Propulsion Urban Air Mobility Aircraft Analysis/Design Tools",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113421,
+   "title": "Optical Measurements of Particle Size and Trajectory in an Arc Jet",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113517,
+   "title": "Space Durability Testing via MISSE-FF of CORIN XLS Polyimide with Increased Flexibility and Tear Resistance",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113525,
+   "title": "Stochastic Cable Harness Coupling to Electric Fields in Spacecraft Cavities",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113556,
+   "title": "Tunable Semiconductor Lasers for GPON and Gas Sensing Applications",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113583,
+   "title": "Virtual MemComputing Machine",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113590,
+   "title": "Weaved Distributed Plastic Optical Fiber Sensor (DIFOS) SHM system",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 113600,
+   "title": "Low-Cost Mixed-Phase Cloud Characterization Sensor Suite",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 116266,
+   "title": "Space Science & Technology Evaluation Facility - First Flight",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2026,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 116284,
+   "title": "Universal Combustion Device Stability",
+   "trl_begin": 8,
+   "trl_current": 9,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 116335,
+   "title": "Astrobotic Terrain Relative Navigation and Visual Velocimetry Sensor",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2018,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 11692,
+   "title": "Bigelow Expandable Activity Module Project",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2020,
+   "match": {
+    "ntrs_id": 20170002581,
+    "ntrs_title": "Bigelow Expandable Activity Module (BEAM) Monitoring System ",
+    "year": 2017,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20170002581/downloads/20170002581.pdf",
+    "score": 0.571,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 117351,
+   "title": "The NASA Technology Taxonomy Recommender System",
+   "trl_begin": 2,
+   "trl_current": 9,
+   "start_year": 2019,
+   "end_year": 2019,
+   "match": {
+    "ntrs_id": 20220016471,
+    "ntrs_title": "T-Rex: The NASA Technology Taxonomy Recommender System",
+    "year": 2022,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20220016471/downloads/NASA%20Technology%20Taxonomy%20Recommender%20System%20-%20T-Rex.pdf",
+    "score": 0.667,
+    "sti_type": "WHITE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 11771,
+   "title": "Core Flight Software",
+   "trl_begin": 9,
+   "trl_current": 9,
+   "start_year": 2012,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20150019915,
+    "ntrs_title": "Lessons from 30 Years of Flight Software",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150019915/downloads/20150019915.pdf",
+    "score": 0.333,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 11919,
+   "title": "A Compact Relativistic Electron Proton Telescope (CREPT) to Investigate Magnetospheric Electron Microbursts",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2012,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 11936,
+   "title": "Observatory for Planetary Investigations from the Stratosphere",
+   "trl_begin": 9,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 11976,
+   "title": "G-LiHT Data Products and Distribution System",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 11977,
+   "title": "Spectral and Radiometric Calibration using Tunable Lasers",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 12460,
+   "title": "Satellite-Based Automatic Dependent Surveillance Broadcast (ADS-B) Operations Flight Test",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20140011404,
+    "ntrs_title": "Traffic Aware Planner (TAP) Flight Evaluation",
+    "year": 2014,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20140011404/downloads/20140011404.pdf",
+    "score": 0.071,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 125341,
+   "title": "Novel Aeroservoelastic Scaled Model Design, Fabrication, and Testing",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125350,
+   "title": "Post-Process Optimizing of Additive-Manufactured Nickel-Based Superalloys",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125366,
+   "title": "Ultra-Lightweight Mechanical Metamaterials for Mitigating Impacts and Crashes of Urban Air Mobility Vehicles",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125386,
+   "title": "AAM Community Integration Platform",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125403,
+   "title": "Advanced Gas Sensing Technology for Space Suits",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125404,
+   "title": "Advanced Heaters for Sorbent Systems",
+   "trl_begin": 3,
+   "trl_current": 9,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125426,
+   "title": "A Ruggedized UAS for Scientific Data Gathering in Harsh Environments",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125459,
+   "title": "Commercialization of Autonomous Drone-based Aircraft Inspection",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125508,
+   "title": "Enhancing UTM Ecosystem Resiliency and Robustness",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125540,
+   "title": "High Current Plasma Cathode for Efficient Space Propulsion",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125564,
+   "title": "High temperature superconducting magnet operating above 15 K for ADR cooling",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125572,
+   "title": "Hydrogen-Based Energy Conservation System",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125642,
+   "title": "MIDAS: Multispectral Imaging and Data Acquisition Service",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125750,
+   "title": "Ruggedized MEMS-VCSEL with high speed data acquisition for Fiber Optic Sensing System",
+   "trl_begin": 3,
+   "trl_current": 9,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 125814,
+   "title": "Urban Weather Sensing Infrastructure Testbed",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2025,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 12847,
+   "title": "Prototype-Technology Evaluator and Research Aircraft",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 12872,
+   "title": "Model Center-Integrated Reduced Order Multi-fidelity Optimization Scheme for NASA MDAO Framework",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 12902,
+   "title": "ISS Additive Manufacturing Facility for On-Demand Fabrication in Space",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20170008163,
+    "ntrs_title": "NASA's In-Space Manufacturing Project: Materials and Manufacturing Process Development Update",
+    "year": 2017,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20170008163/downloads/20170008163.pdf",
+    "score": 0.182,
+    "sti_type": "ABSTRACT",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 12908,
+   "title": "Enhanced Path Planning, Guidance, and Estimation Algorithms for NASA's GMAT",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 12925,
+   "title": "Novel High Pressure Pump-on-a-Chip Technology",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 13541,
+   "title": "Optical Payload for Lasercomm Science",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2009,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 14567,
+   "title": "NASA Earth Science Communications: Airplane to TDRSS",
+   "trl_begin": 9,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 146500,
+   "title": "RFCS-Like Modified Multicopter Autopilot for Autonomy Research",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 146965,
+   "title": "Development and flight testing of in situ airborne spectrally-resolved UV-vis aerosol spectrometers",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2023,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 154431,
+   "title": "Automated Radiation Measurements for Aerospace Safety - Dual Monitor (ARMAS-DM)",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2022,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 154633,
+   "title": "Thermal Control in Lunar Rovers and Structures with Novel Electrochromic Variable-Emissivity Skins",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2022,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 154635,
+   "title": "Robust Multicore Middleware",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": {
+    "ntrs_id": 20230013204,
+    "ntrs_title": "Robust Multicore Middleware (RMM)\u200b ",
+    "year": 2023,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20230013204/downloads/RMuM%20FY23%20GCD%20APR.pdf",
+    "score": 0.75,
+    "sti_type": "POSTER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 154763,
+   "title": "High-Impulse, Scalable, Metal Plasma Thruster for Cubesat Missions",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 154816,
+   "title": "Development of Lunar Vehicle and Payload Thermal Control Systems for Extreme Lunar Environments",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2021,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 157023,
+   "title": "Model-Based Safety and Mission Assurance Implementation (MBSMAI) and Testing",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2023,
+   "end_year": 2025,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 157168,
+   "title": "Cardiovascular Countermeasures",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2024,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20260006082,
+    "ntrs_title": "Cardiovascular and Central Nervous System Risk in Astronauts: The Minipig as a Physiologically Relevant Radiation Model",
+    "year": 2026,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20260006082/downloads/Minipig_Model_of_Astronaut_CV-CNS_Radiation_Risk.pdf",
+    "score": 0.091,
+    "sti_type": "ACCEPTED_MANUSCRIPT",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 16156,
+   "title": "Lab-on-a-Robot Platform for In-Situ Planetary Compositional Analysis",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 16762,
+   "title": "Voice Activated Cockpit Management Systems: Voice-Flight NexGen",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 16783,
+   "title": "Fast Responding Pressure-Sensitive Paint for Large-Scale Wind Tunnel Testing",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 16788,
+   "title": "Thermal Mapping Airborne Simulator for Small Satellite Sensor",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 16842,
+   "title": "Cryogenic Insulation Standard Data and Methodologies",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2014,
+   "match": {
+    "ntrs_id": 20150016085,
+    "ntrs_title": "Cryogenic Insulation Standard Data and Methodologies Project",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150016085/downloads/20150016085.pdf",
+    "score": 0.833,
+    "sti_type": "OTHER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 16854,
+   "title": "Mars Entry Descent and Landing Instrumentation 2",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2014,
+   "end_year": 2021,
+   "match": {
+    "ntrs_id": 20160000694,
+    "ntrs_title": "Mars 2020 Entry, Descent and Landing Instrumentation (MEDLI2)",
+    "year": 2016,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20160000694/downloads/20160000694.pdf",
+    "score": 0.714,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 17748,
+   "title": "Ground Processing Optimization Using Artificial Intelligence Techniques",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 17775,
+   "title": "Innovative Structural and Material Concepts for Low-Weight Low-Drag Aircraft Design",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 17808,
+   "title": "Integrated Visualization Environment for Science Mission Modeling",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20140013318,
+    "ntrs_title": "Concepts to Support HRP Integration Using Publications and Modeling",
+    "year": 2014,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20140013318/downloads/20140013318.pdf",
+    "score": 0.091,
+    "sti_type": "ABSTRACT",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 17959,
+   "title": "Unmanned Aerial Vehicle Diode Laser Sensor for Methane",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 18022,
+   "title": "Enhanced Dynamic Load Sensor for ISS (EDLS-ISS)",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 18083,
+   "title": "Droplet-Sizing Liquid Water Content Sensor",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 18335,
+   "title": "Virtual Training of Compressor Control Room",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 18390,
+   "title": "Navsonde Atmospheric Sampler",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 18428,
+   "title": "Fast Responding Pressure-Sensitive Paint for Large-Scale Wind Tunnel Testing",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 23872,
+   "title": "Thermal Protection Test Bed Pathfinder Development",
+   "trl_begin": 8,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2015,
+   "match": {
+    "ntrs_id": 20150009499,
+    "ntrs_title": "Thermal Protection Test Bed Pathfinder Development Project",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150009499/downloads/20150009499.pdf",
+    "score": 0.833,
+    "sti_type": "OTHER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 32731,
+   "title": "Exposing Microorganisms in the Stratosphere for Planetary Protection",
+   "trl_begin": 8,
+   "trl_current": 9,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": {
+    "ntrs_id": 20150020841,
+    "ntrs_title": "Exposing Microorganisms in the Stratosphere for Planetary Protection Project",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150020841/downloads/20150020841.pdf",
+    "score": 0.833,
+    "sti_type": "OTHER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 33257,
+   "title": "STARwatch to Deliver Objective Sleep Measures for Spaceflight Operations",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33371,
+   "title": "A Geospatial Decision Support System Toolkit",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33454,
+   "title": "Fast Pressure-Sensitive Paint System for Production Wind Tunnel Testing",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20190001340,
+    "ntrs_title": "Wavenumber-frequency Spectra of Pressure Fluctuations on a Generic Space Vehicle Measured via Unsteady Pressure-Sensitive Paint",
+    "year": 2017,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20190001340/downloads/20190001340.pdf",
+    "score": 0.176,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 33480,
+   "title": "Innovative Aerodynamic Modeling for Aeroservoelastic Analysis and Design",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33489,
+   "title": "Unmanned Aerial Vehicle Diode Laser Sensor for Methane",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33620,
+   "title": "Open|SpeedShop Ease of Use Performance Analysis for Heterogenious Processor Systems",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33765,
+   "title": "Chemical Microsensor Instrument for UAV Airborne Atmospheric Measurements",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33878,
+   "title": "Acousto-Optic Tunable Filter-Based Polarimetric Spectral Sensor With Progressive Algorithm For Material Analysis and Mapping",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 33881,
+   "title": "Phased Array Technique for Low Signal-To-Noise Ratio Wind Tunnels",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20160000338,
+    "ntrs_title": "An Overview of 2014 SBIR Phase 1 and Phase 2 Air-Breathing Propulsion",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20160000338/downloads/20160000338.pdf",
+    "score": 0.0,
+    "sti_type": "TECHNICAL_MEMORANDUM",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 33964,
+   "title": "In-Suit Waste Management Technologies",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 34113,
+   "title": "Multi-Sensor Ensemble Aerosol Assimilation - CERES, MODIS and VIIRS",
+   "trl_begin": 1,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 34209,
+   "title": "Linearized FUN3D for Rapid Aeroelastic and Aeroservoelastic Design and Analysis",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 40613,
+   "title": "Core Flight System Satellite Starter Kit",
+   "trl_begin": 9,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 40846,
+   "title": "RainCube, A Precipitation Profiling Radar in a CubeSat",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 40857,
+   "title": "Compact Infrared Radiometer in Space",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2016,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20210012947,
+    "ntrs_title": "IceCube: Spaceflight Demonstration of 883-GHz Cloud Radiometer for Future Science",
+    "year": 2019,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20210012947/downloads/20210012947%20Wu%2C%20D%20STI%20final.pdf",
+    "score": 0.091,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "GOV_PERMITTED"
+   }
+  },
+  {
+   "project_id": 4884,
+   "title": "Mars Science Laboratory Entry, Descent, and Landing Instrumentation",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2014,
+   "match": {
+    "ntrs_id": 20130010087,
+    "ntrs_title": "Mars Science Laboratory Entry, Descent, and Landing Trajectory and Atmosphere Reconstruction",
+    "year": 2013,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20130010087/downloads/20130010087.pdf",
+    "score": 0.6,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 6982,
+   "title": "Microphone Array Signal Processing and Active Noise Control for the In-Helmet Speech Communication, Phase I",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2008,
+   "end_year": 2008,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 71984,
+   "title": "Zero Gravity Mass Measurement Device (ZGMMD) Parabolic Flight Test",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2016,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8575,
+   "title": "A Fast-Response Atmospheric Turbulence (FRAT) Probe with Gas-Sampling Ducts",
+   "trl_begin": 8,
+   "trl_current": 9,
+   "start_year": 2012,
+   "end_year": 2012,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8641,
+   "title": "Robust Flash 3D-FPA Sensor",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2010,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8687,
+   "title": "Grasp Algorithms For Optotactile Robotic Sample Acquisition",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8690,
+   "title": "Low Cost Automated Module Assembly for 180 GHz Devices",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8718,
+   "title": "Medical Operations Decision Support System",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2012,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8719,
+   "title": "A 10kWatt 36GHz Solid-State Power Amplifier using GaN-on-Diamond",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8756,
+   "title": "A Runtime Verification System for Developing, Analyzing and Controlling Complex Safety-Critical Software",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2010,
+   "end_year": 2010,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8767,
+   "title": "Novel Instrumentation for In Situ Combustion Measurements",
+   "trl_begin": 8,
+   "trl_current": 9,
+   "start_year": 2010,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 87830,
+   "title": "Space Communications and Navigation Testbed",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2019,
+   "match": {
+    "ntrs_id": 20120015283,
+    "ntrs_title": "Experiments Program for NASA's Space Communications Testbed",
+    "year": 2012,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20120015283/downloads/20120015283.pdf",
+    "score": 0.5,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 8818,
+   "title": "Small Submersible Robust Microflow Cytometer for Quantitative Detection of Phytoplankton",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 88197,
+   "title": "Model Process Control Language",
+   "trl_begin": 1,
+   "trl_current": 9,
+   "start_year": 2003,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 89368,
+   "title": "A Novel Approach to Balloon Altitude Control for the Purpose of Stratospheric Balloon Trajectory Control",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2016,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 89469,
+   "title": "3-Color DPAS Aerosol Absorption Monitor",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 8975,
+   "title": "Piezoelectric MEMS Microphones for Ground Testing of Aeronautical Systems",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 90177,
+   "title": "Improving the Response of Silicon Carbide Devices to Cosmic Radiation",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 90206,
+   "title": "Fast Pressure-Sensitive Paint System for Production Wind Tunnel Testing",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20190001340,
+    "ntrs_title": "Wavenumber-frequency Spectra of Pressure Fluctuations on a Generic Space Vehicle Measured via Unsteady Pressure-Sensitive Paint",
+    "year": 2017,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20190001340/downloads/20190001340.pdf",
+    "score": 0.176,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 90387,
+   "title": "In-Suit Waste Management Technologies",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 90520,
+   "title": "ModelLab: A Cloud-Based Platform to Support Advanced Geospatial Modeling of Earth Observation Data",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 90799,
+   "title": "Collaborative Assistive Tool To Enable Novel Solutions (CATTENS) Enhanced Model-Based Systems Engineering (MBSE)",
+   "trl_begin": 1,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91282,
+   "title": "Investigation of Environmental Requirements and Regulations for Nuclear Thermal Propulsion Test",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91291,
+   "title": "Investigation of Radionuclide Filtering Technology for Nuclear Thermal Propulsion Engine Testing",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9130,
+   "title": "State-of-the-art, Multi-Fidelity Modeling and Simulation (M&S) Tool for Nonlinear Aeroelasticity",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91331,
+   "title": "Collisions Into Dust Experiment on a Commercial Suborbital Vehicle",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91358,
+   "title": "Wet Lab 2 Testing",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20150018407,
+    "ntrs_title": "Ice Particle Analysis of the Honeywell AL502 Engine Booster",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150018407/downloads/20150018407.pdf",
+    "score": 0.0,
+    "sti_type": "CONFERENCE_PAPER",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 91382,
+   "title": "Exo-Atmospheric Aerobrake Flight Testing",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91391,
+   "title": "Facility for Microgravity Research and Submicroradian Stabilization using sRLV Testing",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2016,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91394,
+   "title": "Printing the Space Future Testing",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20160013379,
+    "ntrs_title": "3D Printing in Zero G Technology Demonstration Mission: Summary of On-Orbit Operations, Material Testing, and Future Work ",
+    "year": 2016,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20160013379/downloads/20160013379.pdf",
+    "score": 0.25,
+    "sti_type": "ABSTRACT",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   }
+  },
+  {
+   "project_id": 91419,
+   "title": "Sintering of Composite Materials under Reduced Gravity Conditions",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91425,
+   "title": "Suborbital Flight Environment Monitor (SFEM) Testing",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2010,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91498,
+   "title": "Hyper-XACT, A Long-Life, High-Performance Attitude Determination & Control System",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2015,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91500,
+   "title": "HYDROS Thruster",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91597,
+   "title": "Environment monitoring suite on suborbital Reusable Launch Vehicle (sRLV)",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2022,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 91671,
+   "title": "Payload Separation Performance of a New 6U CubeSat Canisterized Satellite Dispenser",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93074,
+   "title": "Development of absolute radiometric response functions for HyPlant & G-LiHT using SIRCUS: Goddard\u2019s LiDAR, Hyperspectral, and Thermal (G-LiHT)",
+   "trl_begin": 9,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9314,
+   "title": "Ultrasensitive Analyzer for Realtime, In-Situ Airborne and Terrestrial Measurements of OCS, CO2, and CO",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2012,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93318,
+   "title": "5D Task Analysis Visualization Tool Phase II",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9344,
+   "title": "Glidersonde, a Meteorological Optical Profiling Sensor",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2012,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93452,
+   "title": "Distributed Contact Solver for 3D Dynamics Simulation of Drive Systems with Defects",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93456,
+   "title": "Dynamic Flight Simulation Utilizing High Fidelity CFD-Based Nonlinear Reduced Order Model",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93465,
+   "title": "Electrometric Aviation Soot Monitor",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93705,
+   "title": "Portable Virtual Aircraft Test System (PVATS)",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2017,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9372,
+   "title": "Automated Radiation Measurements for Aviation Safety (ARMAS)",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2015,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93840,
+   "title": "Windhover Unmanned Aircraft Systems (UAS) Software Ecosystem",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 93925,
+   "title": "CubeSat Handling of Multisystem Precision Time Transfer",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2015,
+   "end_year": 2020,
+   "match": {
+    "ntrs_id": 20150023539,
+    "ntrs_title": "CubeSat Handling of Multisystem Precision Time Transfer",
+    "year": 2015,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20150023539/downloads/20150023539.pdf",
+    "score": 1.0,
+    "sti_type": "PRESENTATION",
+    "copyright": "PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 93938,
+   "title": "Multidimensional Processing and Visual Rendering of Complex 3D Biomedical Images, Year 3",
+   "trl_begin": 3,
+   "trl_current": 9,
+   "start_year": 2017,
+   "end_year": 2018,
+   "match": {
+    "ntrs_id": 20170011472,
+    "ntrs_title": "Multidimensional Processing and Visual Rendering of Complex 3D Biomedical Images",
+    "year": 2016,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20170011472/downloads/20170011472.pdf",
+    "score": 0.889,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 94139,
+   "title": "Microgravity Health Care",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2013,
+   "end_year": 2016,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 94197,
+   "title": "Micro-Avionics Multi-Purpose Platform (MicroAMPP)",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2017,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 94245,
+   "title": "Fire Danger Assessment System",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2016,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 94769,
+   "title": "Thermally Conductive Rubber (\"Thubber\") for Passive Cooling of Heat-Generating Hardware Embedded in Soft Goods Space Technologies",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2018,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9481,
+   "title": "Non-Linear Non Stationary Analysis of Two-Dimensional Time-Series Applied to GRACE Data",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 94898,
+   "title": "Compact Total Irradiance Monitor Flight Demonstration",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2018,
+   "end_year": 2025,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 94899,
+   "title": "SNOOPI: SigNals-Of-Opportunity P-band Investigation",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2019,
+   "end_year": 2025,
+   "match": {
+    "ntrs_id": 20220006327,
+    "ntrs_title": "Signals of Opportunity P-band Investigation (SNOOPI) - Mission Overview",
+    "year": 2022,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20220006327/downloads/snoopi_esa4s_v1.01.pdf",
+    "score": 0.714,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 95011,
+   "title": "Launch Weather Decision Support System",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2018,
+   "end_year": 2020,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20220018019,
+    "ntrs_title": "NASA\u2019s Global Precipitation Measurement Mission: Leveraging Stakeholder Engagement & Applications Activities to Inform Decision-making",
+    "year": 2022,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20220018019/downloads/Portier%20et%20al_GPM%20Applications.RSASE.pdf",
+    "score": 0.067,
+    "sti_type": "REPRINT",
+    "copyright": "MAY_INCLUDE_COPYRIGHT_MATERIAL"
+   }
+  },
+  {
+   "project_id": 95028,
+   "title": "Ecoli Anti-Microbial Satellite",
+   "trl_begin": 7,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2018,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 95030,
+   "title": "GeneLab",
+   "trl_begin": 2,
+   "trl_current": 9,
+   "start_year": 2013,
+   "end_year": 2020,
+   "match": {
+    "ntrs_id": 20205009229,
+    "ntrs_title": "GeneLab",
+    "year": 2020,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20205009229/downloads/TechPort%20GeneLab%2010-26%20final.pdf",
+    "score": 1.0,
+    "sti_type": "OTHER",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 9554,
+   "title": "In-Flight and Pre-Flight Detection of Pitot Tube Anomalies",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9567,
+   "title": "Novel Fluid Preservation System",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 95733,
+   "title": "Space Facility for Orbital Remote Manufacturing (SPACEFORM)",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2017,
+   "end_year": 2019,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 95780,
+   "title": "COronal Diagnostic EXperiment (CODEX)",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2018,
+   "end_year": 2024,
+   "match": {
+    "ntrs_id": 20230014008,
+    "ntrs_title": "Coronal Diagnostic Experiment (CODEX)",
+    "year": 2023,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20230014008/downloads/CODEX%20POIWG53.pdf",
+    "score": 1.0,
+    "sti_type": "PRESENTATION",
+    "copyright": "MAY_INCLUDE_COPYRIGHT_MATERIAL"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 9580,
+   "title": "High Turndown Ratio, High Delta-Emittance, Variable Emissivity Electrochromics",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2012,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 95887,
+   "title": "Space Telecommunications Radio System",
+   "trl_begin": 3,
+   "trl_current": 9,
+   "start_year": 2005,
+   "end_year": 2021,
+   "match": {
+    "ntrs_id": 20130004497,
+    "ntrs_title": "Space Telecommunications Radio System STRS Cognitive Radio",
+    "year": 2013,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20130004497/downloads/20130004497.pdf",
+    "score": 0.6,
+    "sti_type": "PRESENTATION",
+    "copyright": "GOV_PUBLIC_USE_PERMITTED"
+   },
+   "best_rejected": null
+  },
+  {
+   "project_id": 9624,
+   "title": "Discrete Geometry Toolkit for Shape Optimization",
+   "trl_begin": 4,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9635,
+   "title": "TORC-SP: High Torque, Low Jitter Scissored-Pair CMG Technology",
+   "trl_begin": 3,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 96432,
+   "title": "Mars Environmental Dynamics Analyzer",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2014,
+   "end_year": 2023,
+   "match": null,
+   "best_rejected": {
+    "ntrs_id": 20210014064,
+    "ntrs_title": "The Mars Environmental Dynamics Analyzer, MEDA.  A Suite of Environmental Sensors for the Mars 2020 Mission",
+    "year": 2021,
+    "pdf": "https://ntrs.nasa.gov/api/citations/20210014064/downloads/Rodriguez-Manfredi_et_al-2021-Space_Science_Reviews.pdf",
+    "score": 0.444,
+    "sti_type": "REPRINT",
+    "copyright": "GOV_PERMITTED"
+   }
+  },
+  {
+   "project_id": 96787,
+   "title": "Wallops Ambient Light Radiometer and Sensor Suite",
+   "trl_begin": 2,
+   "trl_current": 8,
+   "start_year": 2020,
+   "end_year": 2021,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9692,
+   "title": "Non-Thermal Soot Denuder",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2011,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9734,
+   "title": "Energy-Based Acoustic Measurement System for Rocket Noise",
+   "trl_begin": 7,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9737,
+   "title": "Fortran Testing and Refactoring Infrastructure",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2014,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9747,
+   "title": "Calibration/Validation Technology for the CO2 Satellite",
+   "trl_begin": 5,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9860,
+   "title": "Flight Dynamic Simulation with Nonlinear Aeroelastic Interaction using the ROM-ROM Procedure",
+   "trl_begin": 6,
+   "trl_current": 9,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9890,
+   "title": "High-Speed, Low-Power ADC for Digital Beam Forming (DBF) Systems",
+   "trl_begin": 4,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9897,
+   "title": "Dropsonde System for Unmanned Aerial Vehicles",
+   "trl_begin": 5,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  },
+  {
+   "project_id": 9906,
+   "title": "Industrial Scale Production of Celestial Body Simulants",
+   "trl_begin": 6,
+   "trl_current": 8,
+   "start_year": 2011,
+   "end_year": 2013,
+   "match": null,
+   "best_rejected": null
+  }
+ ]
+}

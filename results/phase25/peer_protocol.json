@@ -1,0 +1,237 @@
+{
+ "frozen_utc": "2026-12-17T16:49:17.877194+00:00",
+ "split": "peer",
+ "seed": 2525,
+ "n": 18,
+ "cases": [
+  {
+   "name": "peer20080012738",
+   "reference_trl": 5,
+   "trl_begin": null,
+   "group": "peer:NTRS-20080012738",
+   "ntrs_case": "NTRS-20080012738",
+   "pdf_sha256": "bd72b0cbfa21916bc2671955593a9322b7d0577741ac3db192aa2d81770bf264",
+   "page_count": 25,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20080014216",
+   "reference_trl": 7,
+   "trl_begin": null,
+   "group": "peer:NTRS-20080014216",
+   "ntrs_case": "NTRS-20080014216",
+   "pdf_sha256": "e09ec9d6d97cbcf450ee25e3a1dfaa3f0c65ae6e9e88543f35b117727a389c94",
+   "page_count": 20,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20100017479",
+   "reference_trl": 4,
+   "trl_begin": null,
+   "group": "peer:NTRS-20100017479",
+   "ntrs_case": "NTRS-20100017479",
+   "pdf_sha256": "13495c3ff045415430e778820700cc557b460e071a1097331713cecca5d6d071",
+   "page_count": 56,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20110014980",
+   "reference_trl": 4,
+   "trl_begin": null,
+   "group": "peer:NTRS-20110014980",
+   "ntrs_case": "NTRS-20110014980",
+   "pdf_sha256": "09ef469b023c207be31286fda3e074075917661b6f806c70f651e828e25234db",
+   "page_count": 28,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20110015223",
+   "reference_trl": 6,
+   "trl_begin": null,
+   "group": "peer:NTRS-20110015223",
+   "ntrs_case": "NTRS-20110015223",
+   "pdf_sha256": "290fe6739a59e9efbe377c981f4b4b26afdcd023e3385d689ce9120f66b8bff2",
+   "page_count": 15,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20120013194",
+   "reference_trl": 9,
+   "trl_begin": null,
+   "group": "peer:NTRS-20120013194",
+   "ntrs_case": "NTRS-20120013194",
+   "pdf_sha256": "839695d7c3b09a4622263363188e71068f52f6ca753a60304021f7c0e2771829",
+   "page_count": 4,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20140002784",
+   "reference_trl": 4,
+   "trl_begin": null,
+   "group": "peer:NTRS-20140002784",
+   "ntrs_case": "NTRS-20140002784",
+   "pdf_sha256": "dea2e3fb7e8a77e5b79d0ff6cf2f3b17731c05c1cc10e3470e3e087a28129773",
+   "page_count": 14,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20140005545",
+   "reference_trl": 9,
+   "trl_begin": null,
+   "group": "peer:NTRS-20140005545",
+   "ntrs_case": "NTRS-20140005545",
+   "pdf_sha256": "36b56c653798d9d8acf10b3975780cbf7e905938f4e54011c62637a59678f3cd",
+   "page_count": 19,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20150000734",
+   "reference_trl": 7,
+   "trl_begin": null,
+   "group": "peer:NTRS-20150000734",
+   "ntrs_case": "NTRS-20150000734",
+   "pdf_sha256": "9fd1fa2fafed53baabfe2048b08159d968996c491cdf88dfe0993db0f56812b5",
+   "page_count": 22,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20150009948",
+   "reference_trl": 5,
+   "trl_begin": null,
+   "group": "peer:NTRS-20150009948",
+   "ntrs_case": "NTRS-20150009948",
+   "pdf_sha256": "1c37b95eaf674006a2c9ed06de42c78f82c7752c834adc65e56d73d80f2a4086",
+   "page_count": 14,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text; held-out set, labelled before any module run",
+   "heldout_in_source": true
+  },
+  {
+   "name": "peer20160010587",
+   "reference_trl": 2,
+   "trl_begin": null,
+   "group": "peer:NTRS-20160010587",
+   "ntrs_case": "NTRS-20160010587",
+   "pdf_sha256": "9aacb0199d37c437f93ad8e08817860bc8f6c06c239e922fbf2f93caa3c0c6e1",
+   "page_count": 49,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20170001508",
+   "reference_trl": 6,
+   "trl_begin": null,
+   "group": "peer:NTRS-20170001508",
+   "ntrs_case": "NTRS-20170001508",
+   "pdf_sha256": "3b949307b07247f454bb2cbcc56a6f77ad29742b4e0ce71e95d6efcc9727577a",
+   "page_count": 3,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20190002499",
+   "reference_trl": 2,
+   "trl_begin": null,
+   "group": "peer:NTRS-20190002499",
+   "ntrs_case": "NTRS-20190002499",
+   "pdf_sha256": "068c119790cdec2dad4113a7835973f001637f1a6f940da1f7ce895f283022c9",
+   "page_count": 122,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20190031814",
+   "reference_trl": 7,
+   "trl_begin": null,
+   "group": "peer:NTRS-20190031814",
+   "ntrs_case": "NTRS-20190031814",
+   "pdf_sha256": "9ca3bc93453e41099dd86ccb2d82fcb661905030841d0c281ab12ecfa3b50f23",
+   "page_count": 61,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20200002413",
+   "reference_trl": 6,
+   "trl_begin": null,
+   "group": "peer:NTRS-20200002413",
+   "ntrs_case": "NTRS-20200002413",
+   "pdf_sha256": "dc8c96754feaf89570fa98ad2ef917e7c2855b3b98fe832aebb9f865e8758ab9",
+   "page_count": 12,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text; held-out set, labelled before any module run",
+   "heldout_in_source": true
+  },
+  {
+   "name": "peer20240006994",
+   "reference_trl": 7,
+   "trl_begin": null,
+   "group": "peer:NTRS-20240006994",
+   "ntrs_case": "NTRS-20240006994",
+   "pdf_sha256": "59d276712b31cfd8d3af07d9c182c90bc25d402b1541a168fdc3292d36c70256",
+   "page_count": 13,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text; held-out set, labelled before any module run",
+   "heldout_in_source": true
+  },
+  {
+   "name": "peer20260001009",
+   "reference_trl": 3,
+   "trl_begin": null,
+   "group": "peer:NTRS-20260001009",
+   "ntrs_case": "NTRS-20260001009",
+   "pdf_sha256": "468181190a19eec03d1752aa988166a3f8e614c326e911e7b48e4e084677f5fb",
+   "page_count": 22,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text",
+   "heldout_in_source": false
+  },
+  {
+   "name": "peer20260001044",
+   "reference_trl": 4,
+   "trl_begin": null,
+   "group": "peer:NTRS-20260001044",
+   "ntrs_case": "NTRS-20260001044",
+   "pdf_sha256": "3c5c5c4c4a2d201e0aa96cd85b1bdcf099cf6d2dbf1c43c1a0c143af1d12174b",
+   "page_count": 9,
+   "labelled_by_team": true,
+   "label_origin": "team judgement from report text; held-out set, labelled before any module run",
+   "heldout_in_source": true
+  }
+ ],
+ "skipped": [
+  [
+   "NTRS-20140003189",
+   "label abstained ambiguous scope"
+  ],
+  [
+   "NTRS-20160009293",
+   "no PDF in the published repository"
+  ]
+ ],
+ "label_origin": "another hackathon team's judgement from the report text (not NASA, not us)",
+ "source": "github.com/skyparado/APCTT-Hackathon-2026 (MIT), commit in build/phase25/peer_src/SOURCE_COMMIT.txt",
+ "use": "outside check only; never trained on"
+}

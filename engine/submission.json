@@ -1,0 +1,89 @@
+{
+  "submission_version": "apctt-submission-v3",
+  "team": "ATHENA",
+  "package_id": "athena-stage1-054",
+  "package_version": "0.8.0",
+  "base_id": "apctt-base-9e7fe1324bb6",
+  "declared_package_sha256": "0014fbb63f68b52f9b69ea1e2b0b53816fe29867d6e8fe67a56c8211d84e0291",
+  "license": "MIT",
+  "compute": {
+    "device": "cuda:0",
+    "precision": "float16"
+  },
+  "settings": {
+    "engine": "athena_v3",
+    "neural_weight": 1.0,
+    "neural_device": "auto",
+    "neural_precision": "float16",
+    "neural_top_k": 4,
+    "encoder_batch_size": 256,
+    "neural_cpu_threads": 4,
+    "neural_head": "athena_readiness_head.pt",
+    "readiness_profile": "athena_profile_v3.json",
+    "llm_probe": "qwen3-1.7b",
+    "nli_batch_size": 32,
+    "evidence_judge": "qwen3-4b-instruct-2507-nf4",
+    "low_gate": "athena_lowgate_v2.json",
+    "stage_head": "athena_stagehead_v3.json",
+    "layer_head": "athena_layerhead_v1.json",
+    "trl_head_v4": "athena_trlhead_v4.json"
+  },
+  "models": [
+    {
+      "catalog_id": "all-minilm-l6-v2"
+    },
+    {
+      "catalog_id": "deberta-v3-base-zeroshot-v2.0-c"
+    },
+    {
+      "catalog_id": "qwen3-1.7b"
+    },
+    {
+      "catalog_id": "qwen3-4b-instruct-2507-nf4"
+    },
+    {
+      "name": "EvidenceCoupledReadinessHead",
+      "path": "assets/athena_readiness_head.pt",
+      "team_trained": true,
+      "license": "MIT",
+      "sha256": "c1b6c5432da657d425d1042fa31eb88c9158da094120719ee03051a76fc34b69",
+      "description": "Original 3,259-parameter evidence-coupled ordinal head (unchanged v0.4 checkpoint). In v0.5 it drives the evidence ladder used for abstention gating and for short or synthetic inputs. Development-only structural/NLI silver criterion supervision and authored synthetic controls; not expert gold supervision."
+    },
+    {
+      "name": "AthenaReadinessProfileV3",
+      "path": "assets/athena_profile_v3.json",
+      "team_trained": true,
+      "license": "MIT",
+      "description": "Two standardized multinomial logistic-regression heads stored as numpy weights in JSON: document-level readiness signal families plus case metadata, optionally plus seven Qwen3-1.7B yes/no log-odds. Trained on the 99 public sample cases with organizer-estimated TRLs (not expert labels)."
+    },
+    {
+      "name": "AthenaLowReadinessGateV2",
+      "path": "assets/athena_lowgate_v2.json",
+      "team_trained": true,
+      "license": "MIT",
+      "description": "Standardized logistic regression over the log-softmax of the Qwen3-4B-Instruct-2507 (nf4) answer (A-D) to one multiple-choice stage question over the report summary region; fires only at P>0.95 and then answers TRL 3 (the readiness profile cannot answer below TRL 4). Fitted on 99 public reports (organizer TRL estimates) plus 77 USGS reports with team abstract-based labels (not expert labels)."
+    },
+    {
+      "name": "AthenaLayerHeadV1",
+      "path": "assets/athena_layerhead_v1.json",
+      "team_trained": true,
+      "license": "MIT",
+      "description": "Standardize -> PCA(32) -> multinomial logistic regression (numpy weights in JSON) over the mean last-block hidden state of the frozen catalogue model Qwen3-1.7B on the report summary region with a nine-option stage question; outputs P(TRL 1-9) as nine inputs of the stage head, never a TRL by itself. Trained on 247 labelled real reports (99 public organizer estimates, 148 USGS reports with team abstract-based labels, not expert labels)."
+    },
+    {
+      "name": "AthenaStageHeadV3",
+      "path": "assets/athena_stagehead_v3.json",
+      "team_trained": true,
+      "license": "MIT",
+      "description": "Standardized multinomial logistic regression (numpy weights in JSON) over the 32 readiness-profile features, the seven Qwen3-1.7B yes/no log-odds, the Qwen3-4B-Instruct-2507 (nf4) A-D stage answer and the layer head's nine log-probabilities; trained on 259 labelled real reports (99 public organizer estimates, 160 USGS reports with team abstract-based labels, not expert labels; layer inputs out-of-fold). It moves the TRL down to 2-5 when it puts more than 0.5 of its probability on TRL 5 or below, and up to its own choice when it puts more than 0.7 on TRL 8-9; otherwise the readiness profile decides."
+    },
+    {
+      "name": "AthenaTrlHeadV4",
+      "path": "assets/athena_trlhead_v4.json",
+      "team_trained": true,
+      "license": "MIT",
+      "sha256": "e031deee475754288f61fceb780c5ba5f55dbc9b698b0ca2ce24fa7713cda2be",
+      "description": "Phase 25 v6 weights in the phase 23 v4 format: multinomial logistic regression over TF-IDF of the report summary region, the Qwen3-4B-Instruct-2507 (nf4) log-probabilities of the digits 1-9 for a nine-stage question, and the 43 readiness-route inputs. Trained on NASA TechPort documents and project descriptions, 16 NASA NTRS reports matched to TRL 8-9 TechPort projects (labels = NASA trlCurrent) and USGS reports (organizer estimates and team labels). Chosen by grouped cross-validation on training data only (receipts/phase25/PLAN.md). Held-out H25 (211 TechPort PDFs, TRL 2-7): mean A 0.555. Before publication, 108 vocabulary entries holding e-mail fragments of third parties (from contact lines in the public source text) were disabled; same TRL on all 229 H25 and PEER cases."
+    }
+  ]
+}

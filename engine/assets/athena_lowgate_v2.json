@@ -1,0 +1,49 @@
+{
+ "format": "athena-lowgate-v2",
+ "stage_letters": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "question": "Which best describes the most advanced stage that the assessed technology reached in this report? A) only an idea, concept, theory, framework, conceptual model or literature synthesis; B) developed and tested only in a laboratory, on synthetic data or by desktop analysis; C) applied to a real study area or field site and evaluated against observations, but not yet a delivered operational product; D) a completed product or service that is delivered or used operationally. Answer with a single letter: A, B, C or D.",
+ "mean": [
+  -11.79390795454545,
+  -14.16961818181818,
+  -3.1021465909090917,
+  -7.578709090909086
+ ],
+ "scale": [
+  4.2490784055920345,
+  4.205245188291248,
+  5.369369029905329,
+  5.668131100246044
+ ],
+ "coef": [
+  1.3042876436978723,
+  0.45840676529720265,
+  -0.14626741301494312,
+  -1.8237853326418565
+ ],
+ "intercept": -1.812349757697196,
+ "threshold": 0.95,
+ "override_trl": 3,
+ "llm_catalog_id": "qwen3-4b-instruct-2507-nf4",
+ "provenance": {
+  "training_reports": 176,
+  "positives": 29,
+  "sources": {
+   "public": 99,
+   "hard": 21,
+   "low": 31,
+   "holdout": 30
+  },
+  "regularization_C": 0.3,
+  "class_weight": "balanced",
+  "loo_at_threshold": {
+   "false_alarms": 0,
+   "caught": 13
+  },
+  "note": "Logistic regression over the log-softmax of Qwen3-4B-Instruct-2507 (nf4) answers A-D to one multiple-choice stage question over the report summary region. 99 public reports use organizer TRL estimates; the other reports use team abstract-based labels written before any model run (not expert labels). Train-on-146 / test-on-30 holdout: 0/18 false alarms, 6/12 caught at 0.95. License MIT."
+ }
+}

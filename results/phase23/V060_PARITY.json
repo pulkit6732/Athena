@@ -1,0 +1,27 @@
+{
+ "sets": {
+  "techport_test": {
+   "cases": 168,
+   "agree": 168,
+   "a_engine": 0.5164,
+   "a_offline": 0.5164,
+   "failed": 0
+  },
+  "usgs_batch_e": {
+   "cases": 16,
+   "agree": 16,
+   "a_engine": 0.5938,
+   "a_offline": 0.5938,
+   "failed": 0
+  },
+  "usgs_batch_f": {
+   "cases": 22,
+   "agree": 22,
+   "a_engine": 0.9318,
+   "a_offline": 0.9318,
+   "failed": 0
+  }
+ },
+ "mismatches": [],
+ "missing": []
+}
